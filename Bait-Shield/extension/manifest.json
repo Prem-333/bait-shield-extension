@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Bait Shield",
+  "version": "1.0",
+  "description": "A browser extension to detect and block phishing links in real-time.",
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "tabs",
+    "storage",
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_popup": "popup.html"
+  }
+}

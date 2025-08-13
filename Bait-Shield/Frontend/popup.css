@@ -1,0 +1,11 @@
+body {
+    width: 250px;
+    padding: 10px;
+    background-color: #121927;
+    color: #f0f6fc;
+    font-family: 'Inter', sans-serif;
+    text-align: center;
+}
+h3 {
+    color: #00A6F3;
+}
